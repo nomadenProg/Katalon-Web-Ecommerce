@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>add more than one cart</description>
+   <name>SHP002 - Add Cart 2</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d5e34d59-1c05-4e5e-a7ef-d84225bd4553</testCaseGuid>
+</TestCaseEntity>

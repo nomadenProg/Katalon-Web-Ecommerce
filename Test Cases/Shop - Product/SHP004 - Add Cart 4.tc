@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Remove cart shop</description>
+   <name>SHP004 - Add Cart 4</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3ca267f5-6986-413a-bfe5-3420094dc344</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Valid Credentials</description>
+   <name>LG_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74759298-f058-43e4-9912-a4d7b7a39c45</testCaseGuid>
+</TestCaseEntity>

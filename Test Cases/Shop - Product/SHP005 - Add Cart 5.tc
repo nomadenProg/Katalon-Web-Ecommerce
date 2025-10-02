@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Checkout cart shop</description>
+   <name>SHP005 - Add Cart 5</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>55e8fb2b-e069-4cef-ba6e-5b58010fb31e</testCaseGuid>
+</TestCaseEntity>

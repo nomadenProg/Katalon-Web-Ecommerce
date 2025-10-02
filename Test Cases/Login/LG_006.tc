@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>For Lopping</description>
+   <name>LG_006</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b64d5ad0-f651-4955-9473-70a33a2a1ef7</testCaseGuid>
+</TestCaseEntity>
